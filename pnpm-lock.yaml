@@ -188,6 +188,9 @@ importers:
       '@biomejs/biome':
         specifier: 2.6.11
         version: 2.6.11
+      prettier:
+        specifier: 3.10.3
+        version: 3.10.3
 
 packages:
 
@@ -260,6 +263,11 @@ packages:
     cpu: [x64]
     os: [win32]
 
+  prettier@3.10.3:
+    resolution: {integrity: sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA==}
+    engines: {node: '>=14'}
+    hasBin: true
+
 snapshots:
 
   '@biomejs/biome@2.6.11':
@@ -304,3 +312,5 @@ snapshots:
 
   '@biomejs/cli-win32-x64@2.6.11':
     optional: true
+
+  prettier@3.10.3: {}

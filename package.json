@@ -1,14 +1,14 @@
 {
   "name": "projeto-js",
   "version": "1.0.0",
+  "private": true,
   "description": "",
   "main": "index.js",
-  "scripts": {
-  "lint": "biome lint ."
+  "type": "module",
+  "packageManager": "pnpm@12.29.0",
+  "engines": {
+    "node": ">=20"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
@@ -16,9 +16,16 @@
       "onFail": "download"
     }
   },
-  "packageManager": "pnpm@12.29.0",
-  "type": "module",
+  "scripts": {
+    "lint": "biome lint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
   "devDependencies": {
-    "@biomejs/biome": "2.6.11"
+    "@biomejs/biome": "2.6.11",
+    "prettier": "3.10.3"
   }
 }
