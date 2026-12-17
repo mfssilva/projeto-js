@@ -1,20 +1,15 @@
-<<<<<<< HEAD
-node_modules/
-=======
-
+# Dependências
 node_modules/
 
-.env
-.env.*
-
-*.log
-npm-debug.log*
-pnpm-debug.log*
-
+# Builds e logs
 dist/
 coverage/
+*.log
 
-
-.DS_Store
+# Arquivos ocultos do sistema (Windows e macOS)
 Thumbs.db
->>>>>>> origin/main
+Desktop.ini
+.DS_Store
+
+# Variáveis de ambiente
+.env
