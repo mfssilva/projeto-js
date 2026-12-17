@@ -1,3 +1,6 @@
+<<<<<<< HEAD
+node_modules/
+=======
 
 node_modules/
 
@@ -14,3 +17,4 @@ coverage/
 
 .DS_Store
 Thumbs.db
+>>>>>>> origin/main
